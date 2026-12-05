@@ -1,0 +1,5 @@
+body { background: #f4f6f9; font-family: "Segoe UI", Tahoma, Arial, sans-serif; }
+#errorBox { color: #b00020; font-weight: 600; }
+#studentsBox ul { padding-inline-start: 1.2rem; margin: 0; }
+#studentsBox li { padding: .25rem 0; }
+.report-line { margin: .25rem 0; }
